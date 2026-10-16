@@ -10,6 +10,8 @@ vim.api.nvim_create_user_command('Playwright', 'edit ~/repos/notes/coding/playwr
 
 vim.api.nvim_create_user_command('Errors', 'edit ~/Desktop/errors.md', {})
 
+vim.api.nvim_create_user_command('Spacing', 'edit ~/Desktop/spacing.js', {})
+
 vim.api.nvim_create_user_command('Tmux', 'edit ~/.tmux.conf', {})
 
 -- using arguments in a string / user command
