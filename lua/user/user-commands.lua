@@ -10,6 +10,9 @@ vim.api.nvim_create_user_command('Playwright', 'edit ~/repos/notes/coding/playwr
 
 vim.api.nvim_create_user_command('Errors', 'edit ~/Desktop/errors.md', {})
 
+vim.api.nvim_create_user_command('Pr', 'edit ~/Desktop/pr-description.md', {})
+vim.api.nvim_create_user_command('Pr2', 'edit ~/Desktop/pr-description-notes.md', {})
+
 vim.api.nvim_create_user_command('Spacing', 'edit ~/Desktop/spacing.js', {})
 
 vim.api.nvim_create_user_command('Tmux', 'edit ~/.tmux.conf', {})
@@ -90,9 +93,9 @@ end, {})
 
 vim.api.nvim_create_user_command('Desk', 'edit ~/Desktop/', {})
 
-vim.api.nvim_create_user_command('Todo', 'edit ~/Desktop/planning/1.today-todo.md', {})
+vim.api.nvim_create_user_command('Todo', 'edit ~/repos/planning/1.today-todo.md', {})
 
-vim.api.nvim_create_user_command('Dig', 'edit ~/Desktop/planning/3.digital-standup.md', {})
+vim.api.nvim_create_user_command('Dig', 'edit ~/repos/3.digital-standup.md', {})
 
 vim.api.nvim_create_user_command('Diy', 'edit ~/repos/notes/diy/', {})
 
